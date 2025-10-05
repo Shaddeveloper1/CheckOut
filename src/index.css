@@ -1,0 +1,32 @@
+html, body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: var(--main-bg, #f7f7fa);
+  color: var(--main-color, #23272f);
+  transition: background 0.3s, color 0.3s;
+}
+
+body {
+  display: block;
+}
+
+:root {
+  --main-bg: #f7f7fa;
+  --main-color: #23272f;
+}
+
+/* Day/Night mode via data-theme attribute */
+[data-theme='dark'] {
+  --main-bg: #181a20;
+  --main-color: #f3f3f3;
+}
+
+a {
+  color: #646cff;
+  text-decoration: none;
+}
+a:hover {
+  color: #2e77bb;
+}
